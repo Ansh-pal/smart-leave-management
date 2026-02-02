@@ -1,0 +1,6 @@
+@SmartLeave_HostAddress = http://localhost:5152
+
+GET {{SmartLeave_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
